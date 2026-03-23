@@ -36,8 +36,6 @@ This game was made to practice object-oriented programming
 
 ### Windows
 
-#### Option 1: Run from source
-
 1. Install Python from the official website: https://python.org
 2. Install dependencies
 
@@ -50,10 +48,6 @@ python -m pip install -r requirements.txt
 ```bash
 python main.py
 ```
-
-#### Option 2: Run from executable
-
-1. Double click on Fakerio.exe file inside the Fakerio folder
 
 ### Linux
 
